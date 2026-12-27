@@ -1,0 +1,6 @@
+# Personal data - do not upload
+transactions.csv
+*.xlsx
+
+# Python cache files
+__pycache__/
